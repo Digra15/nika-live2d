@@ -7,7 +7,7 @@ An independent Live2D-style avatar project for **NIKA**, a futuristic anime AI v
 - **Name:** NIKA
 - **Visual theme:** white, lavender, deep purple, neon violet
 - **Style:** anime / futuristic techwear
-- **Signature features:** short silver-lavender hair, violet crystal-like eyes, N-marked audio headset, white-lavender jacket, dark inner suit, pleated techwear skirt, asymmetric legwear, and platform sneakers.
+- **Signature features:** short silver-lavender hair, violet eyes, N-marked audio headset, white-lavender jacket, dark inner suit, pleated techwear skirt, asymmetric legwear, and platform sneakers.
 
 ## Project goals
 
@@ -26,10 +26,7 @@ assets/
   layers/               Layered transparent PNG outputs
   parts/                Validated cropped part assets
   accessories/          Independent accessory assets
-rig/
-  recipes/              Deterministic extraction / composition scripts
-  schema/               Rig schema notes and examples
-model/                  Exported model files (when available)
+rig/                    Rig recipes, schema notes, pivots and physics
 motions/                Motion definitions
 expressions/            Expression presets
 docs/                   Production notes and validation reports
@@ -38,7 +35,7 @@ scripts/                Asset validation and build tooling
 
 ## Layer targets
 
-The initial rig target follows a 47-part anime Live2D hierarchy, adapted for NIKA:
+The initial rig target follows the 47-part anime Live2D hierarchy, adapted for NIKA:
 
 - Back hair, side locks, bangs/crown, ahoge
 - Independent neck/body, face base, ears, and nose
@@ -46,26 +43,29 @@ The initial rig target follows a 47-part anime Live2D hierarchy, adapted for NIK
 - Mouth cavity, tongue, upper teeth, open/pout/closed mouth shapes
 - Inner body, skirt, jacket torso, left/right arms, straps and accessories
 
-The target part map is documented in [docs/PART_DECOMPOSITION.md](docs/PART_DECOMPOSITION.md).
+See [docs/PART_DECOMPOSITION.md](docs/PART_DECOMPOSITION.md).
 
 ## Asset requirements
 
-Every final part should:
+Every final part should be a full-canvas PNG with real alpha, preserve the master canvas coordinates, contain no painted background or fringe, include enough underlap for animation, and be reviewed in a full composite.
 
-- Be a PNG with a **real alpha channel** (transparent exterior pixels).
-- Preserve the same master canvas coordinates until validated extraction.
-- Contain no painted checkerboard, matte, vignette, halo, or background.
-- Include enough underlap for movement at its attachment seams.
-- Be visually checked against the assembled master reference.
+Run:
 
-See [docs/ASSET_PIPELINE.md](docs/ASSET_PIPELINE.md).
+```bash
+npm install
+npm run assets:check
+```
+
+See [docs/ASSET_PIPELINE.md](docs/ASSET_PIPELINE.md) and [docs/ASSET_INVENTORY.md](docs/ASSET_INVENTORY.md).
 
 ## Current status
 
-This repository is initialized. The supplied full-body character sheet is a visual master reference, not yet a decomposed and validated layered rig. Individual generated assets must be normalized and validated before rigging.
+The repository scaffold and asset-validation tooling are initialized. The supplied 1024×1536 character sheet is the visual master reference, but its original file has not yet been committed here. The image concepts generated during the conversation are not yet imported as repository assets. No 47-part RGBA layer set or final rig exists yet.
+
+The master canvas is configured as 1152×1536, adding 64 px to each horizontal side of the source image without resampling.
 
 ## License
 
-The repository currently uses Apache-2.0 for project code and documentation, as selected when the repository was created. Character artwork and third-party reference materials must be tracked with their own rights and attribution; the code license does **not** automatically relicense art assets.
+The root `LICENSE` is Apache-2.0. It applies to project code and documentation only where the relevant rights holder has chosen that license. It does not automatically license NIKA artwork or third-party references.
 
-Do not publish generated or sourced artwork under a license unless the relevant rights holder has authorized that license.
+See [docs/LICENSING_AND_ATTRIBUTION.md](docs/LICENSING_AND_ATTRIBUTION.md) before publishing assets.
