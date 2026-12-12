@@ -1,0 +1,14 @@
+{
+  "name": "nika-live2d",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "NIKA anime AI assistant character assets and Live2D-style rig pipeline",
+  "scripts": {
+    "assets:check": "node scripts/validate-assets.mjs",
+    "assets:check:strict": "node scripts/validate-assets.mjs --strict"
+  },
+  "devDependencies": {
+    "pngjs": "^7.0.0"
+  }
+}
