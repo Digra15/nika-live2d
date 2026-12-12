@@ -1,0 +1,23 @@
+{
+  "characterId": "nika",
+  "characterName": "NIKA",
+  "masterCanvas": {
+    "width": 1152,
+    "height": 1536,
+    "sourceReference": "design/nika-master-front.webp",
+    "sourceReferenceWidth": 1024,
+    "sourceReferenceHeight": 1536,
+    "placement": {
+      "x": 64,
+      "y": 0,
+      "resample": false
+    }
+  },
+  "requiredFormat": "png",
+  "requireNativeAlpha": true,
+  "layerDirectories": [
+    "assets/layers",
+    "assets/parts",
+    "assets/accessories"
+  ]
+}
