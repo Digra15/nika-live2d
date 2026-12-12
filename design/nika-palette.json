@@ -1,0 +1,22 @@
+{
+  "character": "NIKA",
+  "source": "Lembar Desain Karakter Nika AI reference board",
+  "colors": {
+    "primary_white": "#FFFFFF",
+    "secondary_lavender": "#EDE7FF",
+    "accent_violet": "#A855F7",
+    "accent_deep_violet": "#7C3AED",
+    "base_dark": "#1F1F2E",
+    "secondary_dark": "#2F2F3A",
+    "neutral_gray": "#8A8A9E"
+  },
+  "usage": {
+    "primary_white": "jacket shell, sneakers, highlights",
+    "secondary_lavender": "fabric shadows, hair highlights, inner jacket lining",
+    "accent_violet": "neon trims, headset LEDs, eye accents, logos",
+    "accent_deep_violet": "deep purple accents and shadow details",
+    "base_dark": "inner suit, skirt base, gloves, headset shell",
+    "secondary_dark": "deep garment folds and hardware shadows",
+    "neutral_gray": "metallic edges, seams, muted UI details"
+  }
+}
