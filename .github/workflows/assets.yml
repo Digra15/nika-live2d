@@ -1,0 +1,28 @@
+name: Asset validation
+
+on:
+  push:
+    paths:
+      - "assets/**"
+      - "asset.config.json"
+      - "scripts/validate-assets.mjs"
+      - "package.json"
+      - ".github/workflows/assets.yml"
+  pull_request:
+    paths:
+      - "assets/**"
+      - "asset.config.json"
+      - "scripts/validate-assets.mjs"
+      - "package.json"
+      - ".github/workflows/assets.yml"
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-package-lock
+      - run: npm run assets:check
