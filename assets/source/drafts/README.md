@@ -1,9 +1,12 @@
 # Draft Part Assets
 
-This folder stores isolated component drafts generated during the NIKA design process. These are not yet rig-ready.
+This directory is currently empty in the remote repository.
 
-Current draft files:
-- `eye_L_closed.webp` — RGBA crop, 80×36.
-- `eye_R_lashes_upper.webp` — RGBA crop, 79×51.
+The component images generated during the NIKA design workflow are provided separately in the **NIKA Live2D Draft Import Bundle**. Extract that archive into the root of a local clone to populate this folder.
 
-Both include alpha transparency, but neither is full-canvas 1152×1536 or registered to the master. Their resolution is also too small for final-quality facial rigging. Treat them as design references only; regenerate larger, canvas-locked versions before extraction.
+The source images are draft crops, not validated rig layers. They may have non-uniform canvas sizes, glow/halo, stray pixels, and different crop positions. Do not mark them as runtime parts until the native alpha, 1152×1536 canvas registration, edge cleanup, hidden underlap, and assembled composite all pass review.
+
+See:
+- [Asset import guide](../../docs/ASSET_IMPORT_GUIDE.md)
+- [Part decomposition](../../docs/PART_DECOMPOSITION.md)
+- [Asset inventory](../../docs/ASSET_INVENTORY.md)
